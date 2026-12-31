@@ -107,7 +107,7 @@ HandleNativeOpenCLRudesheim >> release [
 		}.
 
 	FFIExternalResourceManager uniqueInstance
-		removeResource:	self.
+		removeResourceRudesheim:	self.
 
 	handlePointer := nil.
 ]
